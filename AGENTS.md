@@ -1,4 +1,4 @@
-# CLAUDE.md — @sektek/synaptik-bullmq
+# @sektek/synaptik-bullmq
 
 BullMQ/Redis job queue transport adapter for `@sektek/synaptik`. Follows the Gateway/Channel duality pattern: `BullMqGateway` processes jobs as events (worker/consumer), `BullMqChannel` enqueues events as jobs (producer).
 
